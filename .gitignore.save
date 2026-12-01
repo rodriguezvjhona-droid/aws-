@@ -1,0 +1,9 @@
+.aws/
+credentials
+config
+.env
+*.pem
+*.key
+secrets/
+*.log
+*.zip
