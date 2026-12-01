@@ -1,0 +1,27 @@
+# Credenciales AWS
+.aws/
+credentials
+config
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Archivos privados y llaves
+*.pem
+*.key
+secrets/
+
+# Archivos temporales
+*.log
+*.zip
+*.bak
+
+# Instalador AWS CLI v2
+dist/
+install
+THIRD_PARTY_LICENSES
+
+# Python
+__pycache__/

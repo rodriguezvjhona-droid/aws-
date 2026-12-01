@@ -495,37 +495,55 @@ aws iam get-user \
 
 # 🗂️ Estructura del repositorio
 
-La estructura propuesta para organizar el aprendizaje es:
+La estructura del repositorio organizada por semanas es:
 
 ```text
-AWS-Cloud-Learning/
+aws-/
 │
 ├── README.md
+├── .gitignore
 │
 ├── Semana-01-Configuracion-AWS/
-│   ├── README.md
+│   ├── SEMANA_1_CONFIGURACION_INICIAL_AWS.md
 │   └── evidencias/
+│       ├── Screenshot 2026-11-25 171514.png
+│       ├── Screenshot 2026-11-25 171607.png
+│       └── Screenshot 2026-11-25 171646.png
 │
 ├── Semana-02-Administracion-IAM/
-│   ├── README.md
+│   ├── CICLO_DE_VIDA_USUARIO_IAM.md
 │   └── evidencias/
+│       ├── 01_usuario_creado.png
+│       ├── 02_usuario_editado.png
+│       ├── 03_politica_adjunta.png
+│       ├── 04_acceso_permitido_ec2.png
+│       ├── 05_acceso_denegado_iam.png
+│       ├── 06_permisos_retirados.png
+│       └── 07_usuario_eliminado.png
 │
-├── Semana-03-Ciclo-de-Vida-S3/
-│   ├── evidencia.md
-│   ├── solo-lectura.json
-│   └── capturas/
-│       ├── 01-identidad-region.png
-│       ├── 02-creacion-bucket.png
-│       ├── 03-archivos-subidos.png
-│       ├── 04-notas-actualizadas.png
-│       ├── 05-enlace-temporal.png
-│       ├── 06-lectura-permitida.png
-│       ├── 07-listado-denegado.png
-│       ├── 08-eliminacion-denegada.png
-│       ├── 09-bucket-no-vacio.png
-│       └── 10-limpieza-recursos.png
-│
-└── .gitignore
+└── Semana-03-Ciclo-de-Vida-S3/
+    ├── AWS-Semana-3-Ciclo-de-Vida-S3.md
+    ├── solo-lectura.json
+    ├── archivos-practica/
+    │   ├── notas.txt
+    │   ├── tareas.txt
+    │   ├── secreto.txt
+    │   ├── carga/
+    │   │   ├── secreto.txt
+    │   │   └── tareas.txt
+    │   └── descargas/
+    │       └── secreto.txt
+    └── evidencias/
+        ├── paso3.png
+        ├── paso7.png
+        ├── paso13.png
+        ├── paso16-1.png
+        ├── paso16-2.png
+        ├── paso21.png
+        ├── paso22.png
+        ├── paso23.png
+        ├── paso24.png
+        └── paso29.png
 ```
 
 ---
